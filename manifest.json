@@ -1,0 +1,11 @@
+{
+  "name": "Wortuhr CH",
+  "version": "2026.12.28",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP8266",
+      "parts": [{ "path": "wortuhr-ch.bin", "offset": 0 }]
+    }
+  ]
+}
